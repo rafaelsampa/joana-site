@@ -13,7 +13,7 @@
 <h2>Dados usados</h2>
 <ul>
 <li><strong>Google Agenda:</strong> somente as agendas criadas pelo próprio aplicativo, com título, data, local, descrição, convidados e respostas aos convites. O aplicativo não acessa outras agendas.</li>
-<li><strong>Google Chat:</strong> as mensagens enviadas para a Joana, com o e-mail de quem escreveu.</li>
+<li><strong>Google Chat:</strong> as mensagens enviadas em particular para a Joana e todas as mensagens do grupo da família criado para falar com ela, incluindo as fotos, com a identificação de quem escreveu. O aplicativo não lê outras conversas.</li>
 <li><strong>Google Drive:</strong> somente os arquivos de uma pasta compartilhada com o aplicativo, apenas para leitura.</li>
 </ul>
 <h2>Para que servem</h2>
@@ -22,6 +22,8 @@
 <ul>
 <li>As mensagens, os lembretes, as notas e a autorização do Google ficam em um servidor doméstico do responsável.</li>
 <li>Para gerar as respostas, o conteúdo necessário a cada pedido é enviado à API da Anthropic, que fornece o modelo de inteligência artificial.</li>
+<li>Fotos enviadas à Joana são apagadas do servidor em até 7 dias, ou 60 dias quando são receitas médicas conferidas pela família. O texto conferido da receita fica guardado até alguém pedir para apagar.</li>
+<li>Uma cópia de segurança dos textos, sem as fotos, fica no Google Drive do responsável, em pasta privada.</li>
 <li>Os convites são enviados pelo Google aos convidados de cada evento.</li>
 <li>Os dados não são vendidos, não são usados para publicidade e não são compartilhados com mais ninguém.</li>
 </ul>
